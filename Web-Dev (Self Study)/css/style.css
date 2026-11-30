@@ -1,0 +1,42 @@
+h1{
+    background-color: aqua;
+    width :150px;
+    text-align: center;
+}
+#div1{
+    box-sizing: border-box;
+    background-color: aqua;
+    height: 100px;
+    width: 100px;
+    border: 5px dashed aliceblue;
+
+    /* border: width 5px;
+    border-style: dashed;
+    border-color: aliceblue; 
+    border-radius: 50%; */
+    padding-top: 25px;
+}
+#div2{
+        box-sizing: border-box;
+
+    background-color: rgb(30, 209, 134);
+    height: 100px;
+    width: 100px;
+    padding-left: 25px;
+    border: 5px dashed rgb(228, 186, 16);
+
+}
+#div3{
+    box-sizing: border-box;
+    background-color: rgb(190, 43, 122);
+    height: 100px;
+    width: 100px;
+    /* padding-top: 30px;
+    padding-left: 25px ;
+    padding-bottom: 30px;
+    padding-right: 25px;
+    */
+    padding: 30px 25px;
+    border: 5px dashed rgb(29, 126, 211);
+
+}
